@@ -1,0 +1,25 @@
+{
+  "name": "gravity-shift",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Gravity Shift — a 3D gravity manipulation puzzle adventure built with Three.js",
+  "author": "BhmN",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "tsx --test tests/*.test.ts",
+    "build:standalone": "node scripts/build-standalone.mjs"
+  },
+  "dependencies": {
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.170.0",
+    "esbuild": "^0.24.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "vite": "^6.0.0"
+  }
+}
